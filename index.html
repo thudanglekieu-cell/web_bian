@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Linh Linh 💙</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #a5e3ff, #4da9e8, #1769aa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    overflow-x: hidden;
+    color: #24577d;
+}
+
+.stars {
+    position: fixed;
+    font-size: 22px;
+    animation: float 5s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-25px) rotate(15deg); }
+}
+
+.container {
+    width: 100%;
+    max-width: 530px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.intro {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.intro h1 {
+    font-size: clamp(28px, 7vw, 40px);
+    margin-bottom: 10px;
+    text-shadow: 2px 3px 8px #22669a;
+}
+
+.intro p {
+    font-size: 15px;
+}
+
+.envelope {
+    background: #eaf8ff;
+    padding: 35px 20px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #164c7b55;
+    transition: .5s;
+}
+
+.envelope-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.envelope h2 {
+    color: #277eb7;
+    margin-bottom: 12px;
+}
+
+.envelope p {
+    font-size: 14px;
+    margin-bottom: 22px;
+    color: #64849d;
+}
+
+button {
+    background: #369ed9;
+    border: none;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #1674b3;
+    transform: scale(1.05);
+}
+
+.letter {
+    display: none;
+    background: #f5fbff;
+    border-radius: 22px;
+    padding: 30px 25px;
+    text-align: left;
+    box-shadow: 0 15px 40px #164c7b55;
+    animation: appear .8s;
+    line-height: 1.9;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter h2 {
+    text-align: center;
+    color: #2388c5;
+    margin-bottom: 22px;
+    font-size: 24px;
+}
+
+.letter p {
+    margin-bottom: 17px;
+    font-size: 15px;
+    color: #426b89;
+}
+
+.highlight {
+    color: #168aca;
+    font-weight: bold;
+}
+
+.signature {
+    text-align: center;
+    margin-top: 25px;
+    color: #278ac2;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.cake {
+    text-align: center;
+    margin: 25px 0 15px;
+    font-size: 75px;
+    animation: bounce 2s infinite;
+}
+
+.final {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #168ac5;
+    margin-bottom: 15px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    animation: rise 6s linear forwards;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    color: white;
+    margin-top: 20px;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" style="top:10%;left:8%">✦</div>
+<div class="stars" style="top:25%;right:8%">♡</div>
+<div class="stars" style="bottom:15%;left:10%">✧</div>
+<div class="stars" style="bottom:25%;right:12%">✦</div>
+
+<div class="container">
+
+    <div class="intro">
+        <h1>Happy 18th Birthday! 💙</h1>
+        <p>A little surprise for Linh Linh ✨</p>
+    </div>
+
+    <div class="envelope" id="envelope">
+        <div class="envelope-icon">💌</div>
+        <h2>You've got a letter!</h2>
+        <p>Một chiếc thư nhỏ dành riêng cho chị đại hôm nay.</p>
+        <button onclick="openLetter()">Open your letter 💙</button>
+    </div>
+
+    <div class="letter" id="letter">
+
+        <h2>Dear nhỏ Linh Linh 💙</h2>
+
+        <p>
+        Ui chời ơi, bạn tôi 18 tuổi rồi đó hen.
+        Lớn hơn t tận 1 tuổi mà, chắc đổi qua gọi
+        <span class="highlight">chị đại</span> cho đúng.
+        </p>
+
+        <p>
+        Nói trôn trôn vậy thôi chứ cũng muốn gửi đôi lời tới cưng.
+        </p>
+
+        <p>
+        Chúc Linh Linh tuổi mới mạnh mẽ, tích cực hơn nha.
+        T biết m mạnh mẽ nhưng mà thêm thì cũng đâu có sao đâu đúng không :)).
+        Tích cực là chìa khóa cho mọi vấn đề nên cố gắng thư giãn chút,
+        đừng tự áp lực quá.
+        Nhưng mà hơn hết thì vẫn là sức khỏe,
+        chơi chạy nhảy cẩn thận tí chứ lại đi hót pi tồ thì buồn.
+        </p>
+
+        <p>
+        Tuổi 18 là cột mốc quan trọng vì mình đủ tuổi để chịu trách nhiệm
+        với cuộc đời mình rồi. Anw vẫn còn ba mẹ lo lắng
+        nhưng mà kiểu cũng cảm giác lớn lớn á :&gt;.
+        Vui vẻ, sống tốt nhen.
+        </p>
+
+        <p>
+        À đúng rồi, <span class="highlight">đậu NV1 nhé!</span>
+        Mà kết quả có như nào thì cũng phải vui, quẩy banh nóc đi
+        vì m đã cố gắng hết sức rồi.
+        </p>
+
+        <p>
+        Sorry bà vì ở xa nên k chúc với tặng quà trực tiếp được,
+        nhma t quý bà lắm hhh.
+        </p>
+
+        <p class="highlight">
+        Lời cuối....
+        </p>
+
+        <div class="cake">🎂</div>
+
+        <div class="final">
+            SINH NHẬT VUI VẺ NHA NHA NHA!!! 🎉
+        </div>
+
+        <div class="signature">
+            With love, 💙<br>
+            Your friend ♡
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with love, just for you ♡
+    </div>
+
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("envelope").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    for(let i = 0; i < 25; i++) {
+        setTimeout(createHeart, i * 120);
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["💙", "🩵", "✨", "♡"][
+        Math.floor(Math.random() * 4)
+    ];
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+</script>
+
+</body>
+</html>
