@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Linh Linh 💙</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #b6e7ff, #66b9ee, #398fd0, #1769a5);
+    color: #28658e;
+    overflow-x: hidden;
+    padding: 35px 15px;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0;
+    animation: flyUp linear forwards;
+}
+
+@keyframes flyUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% { opacity: 0.8; }
+    80% { opacity: 0.7; }
+    100% {
+        transform: translateY(-115vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+/* SPARKLES */
+
+.sparkle {
+    position: fixed;
+    color: white;
+    font-size: 20px;
+    animation: twinkle 2s infinite alternate;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 540px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.header {
+    color: white;
+    margin-bottom: 28px;
+}
+
+.header h1 {
+    font-size: clamp(27px, 7vw, 39px);
+    text-shadow: 2px 3px 10px #17669c;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* ENVELOPE */
+
+.envelope {
+    background: #f2faff;
+    padding: 38px 22px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #174b7255;
+    animation: appear 1s ease;
+}
+
+.envelope-icon {
+    font-size: 78px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+.envelope h2 {
+    color: #328bc2;
+    margin-bottom: 12px;
+}
+
+.envelope p {
+    color: #7795a9;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 30px;
+    background: #399ed6;
+    color: white;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: .3s;
+    box-shadow: 0 5px 15px #236e9c30;
+}
+
+button:hover {
+    background: #207bb9;
+    transform: scale(1.05);
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LETTER */
+
+.letter {
+    display: none;
+    background: #f5fbff;
+    padding: 32px 27px;
+    border-radius: 25px;
+    text-align: left;
+    box-shadow: 0 15px 40px #174b7255;
+    animation: appear 1s ease;
+}
+
+.letter-title {
+    text-align: center;
+    font-size: 27px;
+    color: #278bc7;
+    margin-bottom: 8px;
+}
+
+.letter-subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #91b3c9;
+    margin-bottom: 27px;
+}
+
+.letter p {
+    font-size: 15px;
+    line-height: 1.95;
+    color: #496e89;
+    margin-bottom: 19px;
+}
+
+.highlight {
+    color: #168ac7;
+    font-weight: bold;
+}
+
+/* CAKE */
+
+.cake-area {
+    text-align: center;
+    padding: 15px 0 20px;
+    cursor: pointer;
+}
+
+.candle {
+    width: 12px;
+    height: 37px;
+    background: repeating-linear-gradient(
+        45deg,
+        white,
+        white 5px,
+        #ff8cae 5px,
+        #ff8cae 10px
+    );
+    margin: 0 auto;
+    position: relative;
+    border-radius: 3px;
+}
+
+.flame {
+    position: absolute;
+    width: 17px;
+    height: 22px;
+    background: #ffcf58;
+    border-radius: 50% 50% 40% 40%;
+    top: -22px;
+    left: -2px;
+    box-shadow: 0 0 18px #ffdc72;
+    animation: flicker .5s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: scale(1) rotate(-5deg); }
+    to { transform: scale(1.15) rotate(5deg); }
+}
+
+.cake-top {
+    width: 155px;
+    height: 55px;
+    background: #83d4f1;
+    border: 3px solid white;
+    border-radius: 13px 13px 7px 7px;
+    margin: auto;
+}
+
+.cake-bottom {
+    width: 220px;
+    height: 65px;
+    background: #36a6d4;
+    border: 3px solid white;
+    border-radius: 8px 8px 15px 15px;
+    margin: auto;
+}
+
+.cake-name {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 17px;
+    text-shadow: 1px 2px 3px #176b9b;
+}
+
+.final-message {
+    text-align: center;
+    color: #218ac5;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin: 10px 0 22px;
+}
+
+.signature {
+    text-align: center;
+    color: #5599c1;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+/* MAGIC BUTTON */
+
+.magic-button {
+    display: block;
+    margin: 0 auto 15px;
+    background: #e6f6ff;
+    color: #2586bd;
+    border: 2px solid #b6e7ff;
+}
+
+.footer {
+    color: white;
+    font-size: 12px;
+    margin-top: 22px;
+    text-shadow: 1px 1px 4px #236c9b;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .letter {
+        padding: 27px 20px;
+    }
+
+    .letter p {
+        font-size: 14px;
+    }
+
+    .cake-bottom {
+        width: 190px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND DECORATIONS -->
+
+<div class="sparkle" style="top:12%;left:12%">✦</div>
+<div class="sparkle" style="top:25%;right:10%">✧</div>
+<div class="sparkle" style="bottom:15%;left:8%">✦</div>
+<div class="sparkle" style="bottom:30%;right:9%">✧</div>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+        <h1>Happy 18th Birthday! 💙</h1>
+        <p>A little surprise for Linh Linh ✨</p>
+    </div>
+
+    <!-- ENVELOPE -->
+
+    <div class="envelope" id="envelope">
+
+        <div class="envelope-icon">💌</div>
+
+        <h2>You've got a letter!</h2>
+
+        <p>
+            Một chiếc thư nhỏ dành riêng cho chị đại hôm nay.
+            <br>
+            Ready to open your surprise?
+        </p>
+
+        <button onclick="openLetter()">
+            Open your letter 💙
+        </button>
+
+    </div>
+
+    <!-- BIRTHDAY LETTER -->
+
+    <div class="letter" id="letter">
+
+        <h2 class="letter-title">
+            Dear nhỏ Linh Linh 💙
+        </h2>
+
+        <div class="letter-subtitle">
+            A little letter from someone who cares ♡
+        </div>
+
+        <p>
+            Ui chời ơi, bạn tôi 18 tuổi rồi đó hen.
+            Lớn hơn t tận 1 tuổi mà, chắc đổi qua gọi
+            <span class="highlight">chị đại</span> cho đúng.
+        </p>
+
+        <p>
+            Nói trôn trôn vậy thôi chứ cũng muốn gửi đôi lời tới cưng.
+        </p>
+
+        <p>
+            Chúc Linh Linh tuổi mới mạnh mẽ, tích cực hơn nha.
+            T biết m mạnh mẽ nhưng mà thêm thì cũng đâu có sao đâu
+            đúng không :)).
+            Tích cực là chìa khóa cho mọi vấn đề nên cố gắng thư giãn
+            chút đừng tự áp lực quá.
+            Nhưng mà hơn hết thì vẫn là sức khỏe,
+            chơi chạy nhảy cẩn thận tí chứ lại đi hót pi tồ thì buồn.
+        </p>
+
+        <p>
+            Tuổi 18 là cột mốc quan trọng vì mình đủ tuổi để chịu
+            trách nhiệm với cuộc đời mình rồi, anw vẫn còn ba mẹ
+            lo lắng nhma kiểu cũng cảm giác lớn lớn á :&gt;.
+            Vui vẻ, sống tốt nhen.
+        </p>
+
+        <p>
+            À đúng rồi,
+            <span class="highlight">đậu NV1 nhé!</span>
+            Mà kết quả có như nào thì cũng phải vui,
+            quẩy banh nóc đi vì m đã cố gắng hết sức rồi.
+        </p>
+
+        <p>
+            Sorry bà vì ở xa nên k chúc với tặng quà trực tiếp được,
+            nhma t quý bà lắm hhh.
+        </p>
+
+        <p class="highlight">
+            Lời cuối....
+        </p>
+
+        <!-- GREEN BIRTHDAY CAKE -->
+
+        <div class="cake-area" onclick="cakeSound()">
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-bottom">
+                <div class="cake-name">
+                    nhỏ Linh Linh
+                </div>
+            </div>
+
+            <p style="text-align:center; font-size:12px; margin-top:12px;">
+                ✨ Chạm vào bánh kem đi nè! ✨
+            </p>
+
+        </div>
+
+        <div class="final-message">
+            🎉 SINH NHẬT VUI VẺ<br>
+            NHA NHA NHA!!! 💙
+        </div>
+
+        <button class="magic-button" onclick="magicSound()">
+            ✨ Magic sound
+        </button>
+
+        <div class="signature">
+            With lots of love ♡<br>
+            Your friend 💌
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with love, just for you ♡
+    </div>
+
+</div>
+
+
+<script>
+
+// AUDIO SYSTEM - NO MP3 REQUIRED
+
+const AudioContextClass =
+    window.AudioContext || window.webkitAudioContext;
+
+let audioContext = null;
+
+function playTone(frequency, duration, volume = 0.12) {
+
+    if (!AudioContextClass) return;
+
+    if (!audioContext) {
+        audioContext = new AudioContextClass();
+    }
+
+    if (audioContext.state === "suspended") {
+        audioContext.resume();
+    }
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.type = "sine";
+    oscillator.frequency.setValueAtTime(
+        frequency,
+        audioContext.currentTime
+    );
+
+    gain.gain.setValueAtTime(
+        volume,
+        audioContext.currentTime
+    );
+
+    gain.gain.exponentialRampToValueAtTime(
+        0.001,
+        audioContext.currentTime + duration
+    );
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.start();
+    oscillator.stop(audioContext.currentTime + duration);
+}
+
+
+// OPEN LETTER SOUND
+
+function openSound() {
+    playTone(650, 0.15, 0.15);
+
+    setTimeout(() => {
+        playTone(900, 0.25, 0.10);
+    }, 100);
+}
+
+
+// MAGIC SOUND
+
+function magicSound() {
+
+    playTone(880, 0.35, 0.12);
+
+    setTimeout(() => {
+        playTone(1175, 0.45, 0.10);
+    }, 130);
+
+    setTimeout(() => {
+        playTone(1480, 0.55, 0.08);
+    }, 260);
+}
+
+
+// CAKE SOUND
+
+function cakeSound() {
+
+    playTone(1046, 0.4, 0.12);
+
+    setTimeout(() => {
+        playTone(1318, 0.4, 0.10);
+    }, 150);
+
+    setTimeout(() => {
+        playTone(1568, 0.6, 0.10);
+    }, 300);
+
+    createHeart();
+}
+
+
+// FLOATING HEARTS
+
+const heartTypes = ["💙", "🩵", "🤍", "♡", "💗"];
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        heartTypes[Math.floor(Math.random() * heartTypes.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize = (15 + Math.random() * 23) + "px";
+
+    heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 12000);
+}
+
+
+// CREATE HEARTS CONTINUOUSLY
+
+setInterval(createHeart, 450);
+
+
+// OPEN LETTER
+
+function openLetter() {
+
+    openSound();
+
+    document.getElementById("envelope").style.display = "none";
+
+    document.getElementById("letter").style.display = "block";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    for (let i = 0; i < 25; i++) {
+        setTimeout(createHeart, i * 100);
+    }
+}
+
+</script>
+
+</body>
+</html>
